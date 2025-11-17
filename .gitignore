@@ -1,0 +1,24 @@
+# Security: Never upload secrets
+.env
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# Data & Uploads
+uploads/*
+!uploads/.gitkeep   # This keeps the folder but ignores the files inside
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary scripts
+fix_model.py
